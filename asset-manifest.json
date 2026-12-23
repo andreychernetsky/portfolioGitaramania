@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.fc20aee4.css",
+    "main.js": "/static/js/main.33fb7430.js",
+    "static/js/27.0ae257f8.chunk.js": "/static/js/27.0ae257f8.chunk.js",
+    "static/media/05-big.jpg": "/static/media/05-big.f315645c87f1dfe5c2c6.jpg",
+    "static/media/06-big.jpg": "/static/media/06-big.51b90ae43fdfcf0ab077.jpg",
+    "static/media/programming-big.jpg": "/static/media/programming-big.0d7ce25f7de5d60d97be.jpg",
+    "static/media/header-photo.jpg": "/static/media/header-photo.5bb0eccdc06d4da10d77.jpg",
+    "static/media/game-big.jpg": "/static/media/game-big.f5037cfe8b92bfd89a30.jpg",
+    "static/media/youtube-big.jpg": "/static/media/youtube-big.b7a43fe10d8051f8d757.jpg",
+    "static/media/school-big.jpg": "/static/media/school-big.7cee05eae13b42745793.jpg",
+    "static/media/youtube.jpg": "/static/media/youtube.a8d77508b9da0ab36faa.jpg",
+    "static/media/05.jpg": "/static/media/05.497e1d12eb46a0b52271.jpg",
+    "static/media/game.jpg": "/static/media/game.9a968798448b515613ef.jpg",
+    "static/media/programming.jpg": "/static/media/programming.e4a318997e9657c0efe5.jpg",
+    "static/media/06.jpg": "/static/media/06.86ff2b3c4326d053ac65.jpg",
+    "static/media/school.jpg": "/static/media/school.9677de9ed789463f1080.jpg",
+    "static/media/author.jpg": "/static/media/author.357f32f74c29b982043d.jpg",
+    "index.html": "/index.html",
+    "static/media/sun.svg": "/static/media/sun.4d47962acd6c83e7e7aca592ec39545f.svg",
+    "static/media/team-games.svg": "/static/media/team-games.5ae43df488e56ae0c99252da8d6d4498.svg",
+    "static/media/moon.svg": "/static/media/moon.829f022e764b1d37016e364c5447dfdb.svg",
+    "static/media/team-guitar.svg": "/static/media/team-guitar.c9cf8c5ae638f092170e8a67284da117.svg",
+    "static/media/gitHub-black.svg": "/static/media/gitHub-black.61157a57f0853aa9fd2f3622b730cdfc.svg",
+    "static/media/team-youtube.svg": "/static/media/team-youtube.7f5bd005498e0459e19f28a7f6d2577b.svg",
+    "static/media/team-code.svg": "/static/media/team-code.5655161e19052cd1f1908708d5c20b1e.svg"
+  },
+  "entrypoints": [
+    "static/css/main.fc20aee4.css",
+    "static/js/main.33fb7430.js"
+  ]
+}
