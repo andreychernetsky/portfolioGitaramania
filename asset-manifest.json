@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.fc20aee4.css",
-    "main.js": "/static/js/main.33fb7430.js",
+    "main.css": "/static/css/main.14d5e624.css",
+    "main.js": "/static/js/main.ba760a51.js",
     "static/js/27.0ae257f8.chunk.js": "/static/js/27.0ae257f8.chunk.js",
     "static/media/05-big.jpg": "/static/media/05-big.f315645c87f1dfe5c2c6.jpg",
     "static/media/06-big.jpg": "/static/media/06-big.51b90ae43fdfcf0ab077.jpg",
@@ -9,6 +9,7 @@
     "static/media/header-photo.jpg": "/static/media/header-photo.5bb0eccdc06d4da10d77.jpg",
     "static/media/game-big.jpg": "/static/media/game-big.f5037cfe8b92bfd89a30.jpg",
     "static/media/youtube-big.jpg": "/static/media/youtube-big.b7a43fe10d8051f8d757.jpg",
+    "static/media/blog-big.jpg": "/static/media/blog-big.23a1e30d5e9ceb9b88b7.jpg",
     "static/media/school-big.jpg": "/static/media/school-big.7cee05eae13b42745793.jpg",
     "static/media/youtube.jpg": "/static/media/youtube.a8d77508b9da0ab36faa.jpg",
     "static/media/05.jpg": "/static/media/05.497e1d12eb46a0b52271.jpg",
@@ -16,6 +17,7 @@
     "static/media/programming.jpg": "/static/media/programming.e4a318997e9657c0efe5.jpg",
     "static/media/06.jpg": "/static/media/06.86ff2b3c4326d053ac65.jpg",
     "static/media/school.jpg": "/static/media/school.9677de9ed789463f1080.jpg",
+    "static/media/blog.jpg": "/static/media/blog.65c7be7023c8f7ed7c7d.jpg",
     "static/media/author.jpg": "/static/media/author.357f32f74c29b982043d.jpg",
     "index.html": "/index.html",
     "static/media/sun.svg": "/static/media/sun.4d47962acd6c83e7e7aca592ec39545f.svg",
@@ -27,7 +29,7 @@
     "static/media/team-code.svg": "/static/media/team-code.5655161e19052cd1f1908708d5c20b1e.svg"
   },
   "entrypoints": [
-    "static/css/main.fc20aee4.css",
-    "static/js/main.33fb7430.js"
+    "static/css/main.14d5e624.css",
+    "static/js/main.ba760a51.js"
   ]
 }
